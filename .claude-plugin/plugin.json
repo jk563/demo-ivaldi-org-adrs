@@ -1,0 +1,5 @@
+{
+  "name": "demo-ivaldi-org-adrs",
+  "description": "Demo: Organisation ADRs plugin for Ivaldi. Injects org-wide architecture decision records into Claude Code sessions so implementations follow agreed patterns.",
+  "version": "1.0.0"
+}
